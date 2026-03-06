@@ -10,7 +10,7 @@ import lombok.*;
 public class User {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY) // auto-increment
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
     private String name;
@@ -34,5 +34,6 @@ public class User {
         this.email = requestUser.email();
         this.password = requestUser.password();
     }
+
 
 }
