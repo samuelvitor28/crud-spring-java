@@ -1,0 +1,4 @@
+com\example\crud\controllers\UserController.class
+com\example\crud\domain\UserRepository.class
+com\example\crud\CrudUsuariosApplication.class
+com\example\crud\domain\User.class
